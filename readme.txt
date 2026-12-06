@@ -119,6 +119,14 @@ In `resources/js/` inside the plugin, and publicly at [github.com/wpintegrations
 
 The **Logs** tab shows every delivery with the full request and response.
 
+== Screenshots ==
+
+1. Where a form's submissions go: RD Station Marketing conversion events.
+2. Name the integration and pick one of your Contact Form 7 forms.
+3. Map the form's fields to RD Station's, the LGPD consent checkbox included, and set the conversion identifier.
+4. Every integration in one list, switched on or off with a click.
+5. Settings: your RD Station Marketing connection, and how long delivery logs are kept.
+
 == Changelog ==
 
 = 1.0.0 =
