@@ -4,7 +4,7 @@ Tags: rd station, contact form 7, leads, forms, conversions
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -128,6 +128,9 @@ The **Logs** tab shows every delivery with the full request and response.
 5. Settings: your RD Station Marketing connection, and how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.0.1 =
+* Tweak: a short line in the field map, and in the log after a failed delivery, says what the Pro version adds there.
 
 = 1.0.0 =
 * Initial release: Contact Form 7 → RD Station Marketing conversion events, field mapping with your forms' fields and your account's custom fields, LGPD consent mapping, RD Station attribution cookies, a delivery log, and encrypted credential storage.

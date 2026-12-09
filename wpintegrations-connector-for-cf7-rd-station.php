@@ -3,7 +3,7 @@
  * Plugin Name:       WPIntegrations Form Connector for Contact Form 7 and RD Station
  * Plugin URI:        https://wpintegrations.net/plugins/connect-contact-form-7-to-rd-station/
  * Description:       Send Contact Form 7 submissions to RD Station Marketing as conversion events, with field mapping, LGPD consent and lead attribution. Not affiliated with Contact Form 7 or RD Station.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires Plugins:  contact-form-7
  * Requires PHP:      7.4
@@ -40,7 +40,7 @@ if ( $wpi_cf7rds_pro_alive ) {
 	return;
 }
 
-define( 'WPI_CF7RDS_VERSION', '1.0.0' );
+define( 'WPI_CF7RDS_VERSION', '1.0.1' );
 define( 'WPI_CF7RDS_FILE', __FILE__ );
 define( 'WPI_CF7RDS_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WPI_CF7RDS_URL', plugin_dir_url( __FILE__ ) );
